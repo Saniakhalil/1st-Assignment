@@ -1,0 +1,45 @@
+
+[
+    {
+        "id": 1,
+        "name": "Fresh Apples",
+        "price": 3.50,
+        "unit": "kg",
+        "image": "apples.png"
+    },
+    {
+        "id": 2,
+        "name": "Fresh Potatoes",
+        "price": 2.00,
+        "unit": "kg",
+        "image": "potatoes.png"
+    },
+    {
+        "id": 3,
+        "name": "Green Vegetables",
+        "price": 4.00,
+        "unit": "pack",
+        "image": "asparagus_and_broccoli.png"
+    },
+    {
+        "id": 4,
+        "name": "Fresh Bananas",
+        "price": 2.50,
+        "unit": "dozen",
+        "image": "bananas.png"
+    },
+    {
+        "id": 5,
+        "name": "Fresh Tomatoes",
+        "price": 3.00,
+        "unit": "kg",
+        "image": "tomatoes.png"
+    },
+    {
+        "id": 6,
+        "name": "Organic Honey",
+        "price": 6.50,
+        "unit": "jar",
+        "image": "honey.png"
+    }
+]

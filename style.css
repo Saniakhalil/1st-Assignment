@@ -142,9 +142,9 @@ section#contact
 
 /* CONTACT FORM */
 #contact form {
-    display: flex;
+     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: stretch;
     gap: 10px;
 }
 
@@ -202,19 +202,21 @@ section#contact {
 }
 
 #contact label {
+
     display: block;
+    width: 100%;
+    text-align: left;
     font-size: 18px;
     font-weight: bold;
-    margin-bottom: 5px;
-    text-align: left;
+    margin-bottom: 8px;
     color: #596541;
 }
 #contact input
  {
-    width: 100%;
+     width: 100%;
     height: 48px;
     padding: 12px;
-    margin-bottom: -35px;
+    margin-bottom: 10px;
     border: 2px solid #cccccc;
     border-radius: 25px;
     background-color: white;
@@ -252,9 +254,77 @@ section#contact {
     border-radius: 25px;
     font-size: 17px;
     cursor: pointer;
+    justify-content: center;
+    margin: 0 auto;
 }
 
 /* Button hover */
 #contact button:hover {
     background-color:#a7b68f;
+}
+
+/* PRODUCTS SECTION */
+
+#products {
+    display: block;
+    text-align: center;
+    padding: 30px;
+    background-color: #EBEBD8;
+}
+
+/* PRODUCT GRID */
+
+#product-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 30px;
+}
+
+/* PRODUCT CARDS */
+
+.product-card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+/* PRODUCT IMAGES */
+
+.product-card img {
+    width: 200px;
+    max-width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+/* LOADING AND ERROR */
+
+#loading {
+    color: #455230;
+    font-size: 20px;
+}
+
+#error {
+    color: red;
+    font-weight: bold;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    #product-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    #product-list {
+        grid-template-columns: 1fr;
+    }
+
 }
